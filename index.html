@@ -9,22 +9,6 @@
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body class="bg-[#121212] text-[#f8f8f8] min-h-screen flex flex-col font-sans transition-colors duration-300">
-    <!-- Configurable Ad Banner -->
-    <a id="ad-banner-link" href="https://www.instagram.com/chawaniiy" target="_blank" class="block bg-[#0a0f1d] border-b border-white/5 overflow-hidden">
-        <div class="flex items-center h-10 w-full relative">
-            <!-- News Ticker -->
-            <div class="absolute inset-0 flex items-center justify-center">
-                <span id="ad-banner-text" class="text-[13px] text-[#7dd3fc] font-bold ticker-glow text-center leading-tight">
-                    BO REKLAME DM US: @chawaniiy
-                </span>
-            </div>
-            <!-- Countdown Badge -->
-            <div class="ml-auto pr-4 z-10">
-                <span id="countdown-badge" class="bg-[#ff6b00] text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg shadow-[#ff6b00]/20 min-w-[45px] text-center tabular-nums">15s</span>
-            </div>
-        </div>
-    </a>
-
     <!-- Landing Page -->
     <div id="landing-page" class="flex flex-col min-h-[calc(100vh-40px)] relative overflow-hidden">
         <div class="stars-container"></div>
@@ -81,22 +65,6 @@
 
     <!-- Chat Page (Hidden by default) -->
     <div id="chat-page" class="hidden fixed inset-0 z-50 bg-black flex flex-col">
-        <!-- News Ticker in Chat -->
-        <a id="ad-banner-link-chat" href="https://www.instagram.com/chawaniiy" target="_blank" class="block bg-[#0a0f1d] border-b border-white/5 overflow-hidden">
-            <div class="flex items-center h-10 w-full relative">
-                <!-- News Ticker -->
-                <div class="absolute inset-0 flex items-center justify-center">
-                    <span class="text-[13px] text-[#7dd3fc] font-bold ticker-glow text-center leading-tight">
-                        BO REKLAME DM US: @chawaniiy
-                    </span>
-                </div>
-                <!-- Countdown Badge -->
-                <div class="ml-auto pr-4 z-10">
-                    <span class="countdown-badge-chat bg-[#ff6b00] text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg shadow-[#ff6b00]/20 min-w-[45px] text-center tabular-nums">15s</span>
-                </div>
-            </div>
-        </a>
-        
         <!-- Chat Header -->
         <header class="p-4 flex items-center justify-between border-b border-zinc-800 bg-zinc-900/50 backdrop-blur-xl">
             <button id="exit-chat" class="p-2 text-zinc-400 hover:text-white transition-colors">

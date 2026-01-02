@@ -79,10 +79,8 @@ document.addEventListener('DOMContentLoaded', () => {
         lucide.createIcons();
     }
 
-    // 2. Initialize and Start Ad Rotation with Countdown
-    updateBanners(); 
-    startCountdown();
-
+    // 2. Initialize and Start Ad Rotation with Countdown - REMOVED
+    
     // 3. Theme Toggle Removed
     
     // 4. Gender Selection
